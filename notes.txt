@@ -1,0 +1,63 @@
+Asset scorecard allows you to select a pair and see the data
+It has 3 scores 
+technical score 
+sentiment score 
+Macroeconomic score
+
+technicals
+technical score , 4H/Daily trend 
+seasonality score
+
+Sentiment
+bullish sentiment and bearish sentiment
+
+Institutional activity
+COT net positioning
+COT latest buys/sells
+
+Economic growth
+GDP growth QOQ
+Manufacturing PMS
+Services PMIS
+Retails Sales MoM
+Consumer Confidence
+
+Inflation
+CPI YOY
+PPI YOY
+PCE YOY
+2yr Yield(21 day SMA)
+
+Jobs Market
+Non farms Payroll
+Unemployment Rate
+Weekly Jobless Claims
+ADP Employment change
+JOLTS Job Openings
+
+The macroenomic score has direction(bearish, bullish), Actual , Forecast, Surprise and Date
+
+
+Edge finder score 
+it's a market snapshot that gives trades when the score is above 5 for bullish trades and 
+below 5 we get bearish trades 
+
+Top setups
+above a score of 6 is very bullish
+below 6 is a very bearish 
+-3 to 3 are neutral and the inbetween are bearish/ bullish
+
+COT data
+Latest COT report (non commercial)
+we have a table with the following columns
+long contracts
+short contracts
+change in long contracts
+change in short contracts
+% long
+% short
+% net change 
+Net position 
+Open interest
+change in open interest
+
