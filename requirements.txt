@@ -26,3 +26,4 @@ urllib3==2.8.0
 websockets==17.4
 xlrd==2.0.2
 yfinance==1.8.0
+setuptools>=68
