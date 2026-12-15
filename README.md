@@ -120,7 +120,7 @@ All refresh functions live in `live_data.py`. They never raise on network failur
 - The 2-year yield indicator is usually unavailable.
 - US indices are often net short by leveraged funds for hedging, which can bias the institutional read bearish.
 - ForexFactory event names change. If an indicator comes back missing, add the exact event name to `FALLBACKS` in `fundamentals.py`.
-- `cot-reporter/main.py`, `geturls.py`, `extract.py`, `archive.py` and `writemaster.py` are an older COT pipeline. `archive.py` moves files out of `data/stage`, so do not run it alongside the current code.
+
 
 ## Roadmap
 
