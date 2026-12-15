@@ -38,7 +38,7 @@ Folder names are set in `settings.py`. Change them there, not in the other files
 ```
 python -m venv .venv
 .venv\Scripts\activate
-pip install pandas xlrd beautifulsoup4
+pip install -r requirements.txt
 # plus whatever forexfactory_scraper itself requires
 py fundamentals.py X --doctor      # lists every expected folder and file as OK or MISSING
 ```
