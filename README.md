@@ -125,8 +125,8 @@ All refresh functions live in `live_data.py`. They never raise on network failur
 
 ## Roadmap
 
-Fix the 2-year yield indicator.
-Build a pipeline for pulling historical and real-time broker sentiment data.
-Create an ML model to map the indicator weights indvidualy for each asset.
-Add framework to connect the asset scorecard API to CPP so we can use it on MQL5.
-Build an interactive HTML dashboard on top of the JSON output + plot 1st and 2nd derivatives of the data. Basically migrate the entire project away from using cmd to an actual UI.
+- Fix the 2-year yield indicator.
+- Build a pipeline for pulling historical and real-time broker sentiment data.
+- Create an ML model to map the indicator weights indvidualy for each asset.
+- Add framework to connect the asset scorecard API to CPP so we can use it on MQL5.
+- Build an interactive HTML dashboard on top of the JSON output + plot 1st and 2nd derivatives of the data. Basically migrate the entire    project away from using cmd to an actual UI.
